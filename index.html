@@ -27,18 +27,33 @@
 
     <!-- Intro: kept short so the work does the talking -->
     <section class="intro container">
-      <p class="eyebrow">UI/UX design · Front-end development</p>
-      <h1>I design interfaces in Figma and build them with HTML, CSS and JavaScript.</h1>
-      <div class="intro-actions">
-        <a class="btn btn-primary" href="#work">View my work</a>
-        <a class="btn btn-ghost" href="mailto:franklinlo9125@gmail.com">Get in touch</a>
+      <div class="intro-text">
+        <p class="eyebrow">UI/UX design · Front-end development</p>
+        <h1>I design interfaces in Figma and build them with HTML, CSS and JavaScript.</h1>
+        <div class="intro-actions">
+          <a class="btn btn-primary" href="#work">View my work</a>
+          <a class="btn btn-ghost" href="mailto:franklinlo9125@gmail.com">Get in touch</a>
+        </div>
+      </div>
+
+      <!-- A quick look at the work, linking to each project -->
+      <div class="hero-art">
+        <a class="art art-a" href="#optima" aria-label="Go to Optima project">
+          <img src="images/optima-records.jpg" width="1600" height="1138" alt="">
+        </a>
+        <a class="art art-b" href="#coffee" aria-label="Go to Arthur Coffee Beans project">
+          <img src="images/coffee-home.jpg" width="1600" height="1533" alt="">
+        </a>
+        <a class="art art-c" href="#dana" aria-label="Go to DANA Bisnis project">
+          <img src="images/dana-referral.png" width="402" height="874" alt="">
+        </a>
       </div>
     </section>
 
     <section id="work" class="work container" aria-label="Selected work">
 
       <!-- Project 1: Optima -->
-      <article class="project">
+      <article class="project" id="optima">
         <div class="project-head">
           <span class="project-num">01</span>
           <div>
@@ -62,7 +77,7 @@
           </ul>
         </div>
 
-        <div class="gallery tint-green">
+        <div class="gallery gallery-split tint-green">
           <a class="shot shot-wide" href="images/optima-records.jpg" target="_blank" rel="noopener">
             <img src="images/optima-records.jpg" width="1600" height="1138" alt="Optima records screen with filters for date, invoice number and item name above a table of invoices" loading="lazy">
           </a>
@@ -78,7 +93,7 @@
       </article>
 
       <!-- Project 2: DANA Bisnis -->
-      <article class="project">
+      <article class="project" id="dana">
         <div class="project-head">
           <span class="project-num">02</span>
           <div>
@@ -128,7 +143,7 @@
       </article>
 
       <!-- Project 3: Arthur Coffee Beans -->
-      <article class="project">
+      <article class="project" id="coffee">
         <div class="project-head">
           <span class="project-num">03</span>
           <div>
@@ -152,7 +167,7 @@
           </ul>
         </div>
 
-        <div class="gallery tint-brown">
+        <div class="gallery gallery-split tint-brown">
           <a class="shot shot-wide" href="images/coffee-home.jpg" target="_blank" rel="noopener">
             <img src="images/coffee-home.jpg" width="1600" height="1533" alt="Arthur Coffee Beans home page with a hero image of coffee beans and cards for Americano, Cappuccino and Espresso" loading="lazy">
           </a>
